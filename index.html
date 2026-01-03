@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página de Usuario</title>
+    <style>
+        /* Estilos CSS */
+        body {
+            background-color: #cccccc; /* Fondo gris claro */
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column; /* Organiza los elementos verticalmente */
+            align-items: center; /* Centra horizontalmente */
+            justify-content: center; /* Centra verticalmente */
+            min-height: 100vh; /* Asegura que ocupe toda la altura de la ventana */
+        }
+
+        .contenedor {
+            background-color: #ffffff; /* Fondo blanco para el recuadro principal */
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra sutil */
+            text-align: center;
+            width: 80%; /* Ancho del contenedor */
+            max-width: 400px; /* Ancho máximo */
+        }
+
+        h1 {
+            color: #333333;
+            margin-bottom: 20px;
+            font-size: 1.2em;
+        }
+
+        /* Estilo para el campo de entrada (input) */
+        input[type="text"] {
+            width: 90%;
+            padding: 10px;
+            margin-top: 10px;
+            border: 1px solid #dddddd;
+            border-radius: 4px;
+            box-sizing: border-box; /* Incluye padding y borde en el ancho total */
+            font-size: 1em;
+        }
+
+        .pie-pagina {
+            position: absolute; /* Posiciona el texto superior */
+            top: 20px;
+            width: 100%;
+            text-align: center;
+            color: #555555; /* Color de texto para el pie */
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="pie-pagina">
+        Hecho por **whatvixx** para **Permboy**
+    </div>
+
+    <div class="contenedor">
+        <h1>Escribe el usuario</h1>
+        <input type="text" placeholder="Ingresa tu nombre de usuario aquí...">
+    </div>
+
+</body>
+</html>
+
